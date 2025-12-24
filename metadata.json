@@ -1,0 +1,5 @@
+{
+  "name": "RAG Assistant - AI Learning Lab",
+  "description": "A high-performance RAG-based learning platform that answers strictly from uploaded documents with adjustable difficulty levels.",
+  "requestFramePermissions": []
+}
